@@ -1,7 +1,7 @@
 public abstract class Human {
 
-    String name;
-    int age;
+    protected String name;
+    protected int age;
 
     Human(){
 
@@ -12,5 +12,7 @@ public abstract class Human {
         this.age = age;
 
     }
+
+
 
 }

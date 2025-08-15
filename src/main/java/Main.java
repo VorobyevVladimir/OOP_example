@@ -8,8 +8,9 @@ public class Main {
 
         Student[] group = {student1, student2, student3};
 
-        student3.study();
         System.out.println(student3);
+
+
 
     }
 }
