@@ -1,4 +1,4 @@
-public class Student extends Human{
+public class Student extends Human implements studentAction, Cloneable{
 
     private double gpa;
     private boolean isEnrolled;
@@ -52,14 +52,20 @@ public class Student extends Human{
         this.isEnrolled = isEnrolled;
     }
 
-    //usual method
-    void study(){
+    @Override
+    public void study(){
         System.out.println(this.name + " is studying");
     }
 
     //toString
     @Override
     public String toString(){
-        return this.name + " " + this.age + " " + this.gpa + " " + this.isEnrolled;
+        return "name: " +  this.name + "\n" + "age: " + this.age + "\n" + "gpa: " +this.gpa + "\n" + "Is enrolled: " +  this.isEnrolled;
+    }
+
+    //clone
+    @Override
+    public Object clone() throws CloneNotSupportedException {
+        return super.clone();
     }
 }
